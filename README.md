@@ -1,4 +1,4 @@
-# Тестовое задание к вакансии https://career.habr.com/vacancies/1000119444
+# Тестовое задание 
 
 Каталог исполнителей, их альбомов и песен с API на Django Rest Framework.
 
